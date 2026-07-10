@@ -18,32 +18,3 @@ export interface AuthState {
   successMessage: string | null;
 }
 
-export interface Task {
-  id: string;
-  title: string;
-  status: 'pending' | 'in_progress' | 'completed';
-  priority: 'low' | 'medium' | 'high';
-  assignedTo: string;
-  dueDate: string;
-  category: string;
-}
-
-export interface ActivityLog {
-  id: string;
-  timestamp: string;
-  user: string;
-  action: string;
-  status: 'success' | 'warning' | 'info';
-  details: string;
-}
-
-export interface DashboardStats {
-  totalRevenue: number;
-  activeUsers: number;
-  conversionRate: number;
-  openTasks: number;
-  revenueChange: number;
-  usersChange: number;
-  conversionChange: number;
-  tasksChange: number;
-}

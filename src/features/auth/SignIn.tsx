@@ -26,7 +26,7 @@ export default function SignIn() {
     dispatch(clearMessages());
   }, [demoRole, dispatch]);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!email || !password) {
       dispatch(loginFailure('Please fill in all fields.'));
